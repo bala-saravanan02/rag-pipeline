@@ -4,6 +4,7 @@ from pipeline.Ingestion_pipeline import IngestionPipeline
 if __name__ == "__main__":
     files = [
         "C:/Users/manim/Downloads/report.pdf"
+
     ]
 
     pipeline = IngestionPipeline(files)
